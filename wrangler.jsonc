@@ -13,13 +13,13 @@
 	"queues": {
 		"consumers": [
 			{
-				"queue": "my-queueQueue"
+				"queue": "my-queue"
 			}
 		],
 		"producers": [
 			{
 				"binding": "MY_QUEUE",
-				"queue": "my-queueQueue"
+				"queue": "my-queue"
 			}
 		]
 	}
